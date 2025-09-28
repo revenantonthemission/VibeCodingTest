@@ -1,0 +1,5 @@
+{
+  "name": "FitBridge",
+  "description": "A prototype for a unified fitness platform that provides personalized AI-powered workout plans and helps users find and compare local gyms based on various criteria like crowd levels, pricing, and available equipment.",
+  "requestFramePermissions": []
+}
